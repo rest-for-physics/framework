@@ -30,7 +30,7 @@ ask()     { echo -e "${BOLD}$*${RESET}"; }
 sep()     { echo "-------------------------------------------------------------"; }
 
 # Set this to the matching release tag before publishing each new release.
-DEFAULT_RELEASE_TAG="v2.4.3"
+DEFAULT_RELEASE_TAG="v2.4.4"
 RELEASE_TAG=""
 DEVELOPMENT="no"
 while [[ $# -gt 0 ]]; do
