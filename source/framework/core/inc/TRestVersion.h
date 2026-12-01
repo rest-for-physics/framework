@@ -13,10 +13,10 @@
  *
  */
 #define REST_RELEASE "2.4.4"
-#define REST_RELEASE_DATE "Mon Nov 30"
-#define REST_RELEASE_TIME "12:58:16 CET 2026"
-#define REST_RELEASE_NAME "Jagadish Chandra Bose"
-#define REST_GIT_COMMIT "d3754530"
+#define REST_RELEASE_DATE "Tue Dec  1"
+#define REST_RELEASE_TIME "12:27:24 CET 2026"
+#define REST_RELEASE_NAME "Martin Heinrich Klaproth"
+#define REST_GIT_COMMIT "7161147f"
 #define REST_VERSION_CODE 132100
 #define REST_VERSION(a, b, c) (((a) << 16) + ((b) << 8) + (c))
 #define REST_SCHEMA_EVOLUTION "ON"
