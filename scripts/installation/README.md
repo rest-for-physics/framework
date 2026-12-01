@@ -12,7 +12,7 @@ The script is interactive and will guide you through each step. Press Enter at
 the release prompt to accept the displayed stable version:
 
 ```text
-REST release to install [default: v2.4.3]:
+REST release to install [default: v2.4.4]:
 ```
 
 The default is fixed in this copy of the installer; it does not automatically
@@ -50,8 +50,8 @@ release tag stops the installation; it never falls back to development code.
 
 For release maintainers: set `DEFAULT_RELEASE_TAG` in `install_rest.sh` to the
 matching tag before publishing each release, update the prompt example above,
-and validate the no-option installation. The current `v2.4.3` default is the
-existing published stable release; the upcoming release's name is still pending.
+and validate the no-option installation. The matching tag must be published
+before users can install the default release.
 
 ## Install modes
 
